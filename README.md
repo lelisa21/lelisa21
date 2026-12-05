@@ -45,7 +45,7 @@ Over the past year I’ve shipped real-time systems, solid REST APIs, and platfo
 
 ## Achievements
 
-- **Winner** — GDG AASTU Tech Fest 2026 *(97.5%)*
+- **Winner**  GDG AASTU Tech Fest 2026 *(97.5%)*
 - **Top 5 Finalist (4th)** : STARK Official Hackathon *(~79 projects)*
 - **ALX Certificate of Appreciation** : peer mentoring & inclusive learning support
 
